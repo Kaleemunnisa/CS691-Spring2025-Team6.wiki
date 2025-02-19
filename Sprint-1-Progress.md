@@ -188,10 +188,10 @@ const SignUpScreen = () => {
     </td>
     <td style="text-align: center;">
     <video width="200"  controls autoplay muted>
-  <source src="https://github.com/user-attachments/assets/0ec92bac-a8ce-40de-8c85-fcf4078be84d" type="video/mp4">
-  <source src="https://github.com/user-attachments/assets/0ec92bac-a8ce-40de-8c85-fcf4078be84d" type="video/webm">
-  <source src="https://github.com/user-attachments/assets/0ec92bac-a8ce-40de-8c85-fcf4078be84d" type="video/ogg">
-  <a href="https://github.com/user-attachments/assets/0ec92bac-a8ce-40de-8c85-fcf4078be84d"> Overview Vedio</a>
+  <source src="https://github.com/user-attachments/assets/0ec92bac-a8ce-40de-8c85-fcf4078be84d.mp4" type="video/mp4">
+  <source src="https://github.com/user-attachments/assets/0ec92bac-a8ce-40de-8c85-fcf4078be84d.webm" type="video/webm">
+  <source src="https://github.com/user-attachments/assets/0ec92bac-a8ce-40de-8c85-fcf4078be84d.ogg" type="video/ogg">
+  <!-- <a href="https://github.com/user-attachments/assets/0ec92bac-a8ce-40de-8c85-fcf4078be84d"> Overview Vedio</a> -->
 </video>
     </td>
   </tr>
