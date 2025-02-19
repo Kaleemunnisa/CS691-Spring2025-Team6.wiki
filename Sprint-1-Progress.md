@@ -191,7 +191,6 @@ const SignUpScreen = () => {
   <source src="https://github.com/user-attachments/assets/0ec92bac-a8ce-40de-8c85-fcf4078be84d" type="video/mp4">
   <source src="https://github.com/user-attachments/assets/0ec92bac-a8ce-40de-8c85-fcf4078be84d" type="video/webm">
   <source src="https://github.com/user-attachments/assets/0ec92bac-a8ce-40de-8c85-fcf4078be84d" type="video/ogg">
-  <img src="https://github.com/user-attachments/assets/ff58b426-9c7c-4937-b552-7601ecaa8124" width="200" alt="Sri Ramgopal Tandra"> 
   <a href="https://github.com/user-attachments/assets/0ec92bac-a8ce-40de-8c85-fcf4078be84d"> Overview Vedio</a>
 </video>
     </td>
