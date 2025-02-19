@@ -187,8 +187,10 @@ const SignUpScreen = () => {
       <img src="https://github.com/user-attachments/assets/db87f028-cbed-4207-a29f-c61970a88494" width="200" alt="Vijay Kumar">
     </td>
     <td style="text-align: center;">
-    <video width="200"  autoplay muted>
+    <video width="200"  controls autoplay muted>
   <source src="https://github.com/user-attachments/assets/0ec92bac-a8ce-40de-8c85-fcf4078be84d" type="video/mp4">
+  <source src="https://github.com/user-attachments/assets/0ec92bac-a8ce-40de-8c85-fcf4078be84d" type="video/webm">
+  <source src="https://github.com/user-attachments/assets/0ec92bac-a8ce-40de-8c85-fcf4078be84d" type="video/ogg">
   Your browser does not support the video tag.
 </video>
     </td>
