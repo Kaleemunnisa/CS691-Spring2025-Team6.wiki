@@ -172,9 +172,6 @@ const SignUpScreen = () => {
 <td style="text-align: center;">
   <p style="font-size: 10px;"><strong>Suggestions Screen</strong></p>
 </td>
-<td style="text-align: center;">
-  <p style="font-size: 10px;"><strong>Overview</strong></p>
-</td>
   </tr>
   <tr>
   <td style="text-align: center;">
@@ -186,13 +183,9 @@ const SignUpScreen = () => {
     <td style="text-align: center;">
       <img src="https://github.com/user-attachments/assets/db87f028-cbed-4207-a29f-c61970a88494" width="200" alt="Vijay Kumar">
     </td>
-    <td style="text-align: center;">
-    <video width="200"  controls autoplay muted>
-  <source src="https://github.com/user-attachments/assets/0ec92bac-a8ce-40de-8c85-fcf4078be84d.mp4" type="video/mp4">
-  <source src="https://github.com/user-attachments/assets/0ec92bac-a8ce-40de-8c85-fcf4078be84d.webm" type="video/webm">
-  <source src="https://github.com/user-attachments/assets/0ec92bac-a8ce-40de-8c85-fcf4078be84d.ogg" type="video/ogg">
-  <!-- <a href="https://github.com/user-attachments/assets/0ec92bac-a8ce-40de-8c85-fcf4078be84d"> Overview Vedio</a> -->
-</video>
-    </td>
   </tr>
 </table>
+
+---
+
+### [Click here to watch the video](https://github.com/user-attachments/assets/dbf17e11-4825-4af4-b4a1-2c77029ef1f0)
