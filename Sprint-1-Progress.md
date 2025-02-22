@@ -163,17 +163,6 @@ const SignUpScreen = () => {
 
 <table>
   <tr>
-    <td style="text-align: center;">
-  <p style="font-size: 10px;"><strong>Login Screen</strong></p>
-</td>
-<td style="text-align: center;">
-  <p style="font-size: 10px;"><strong>Input Section for City</strong></p>
-</td>
-<td style="text-align: center;">
-  <p style="font-size: 10px;"><strong>Suggestions Screen</strong></p>
-</td>
-  </tr>
-  <tr>
   <td style="text-align: center;">
       <img src="https://github.com/user-attachments/assets/ff58b426-9c7c-4937-b552-7601ecaa8124" width="200" alt="Sri Ramgopal Tandra"> 
     </td>
@@ -182,6 +171,17 @@ const SignUpScreen = () => {
     </td>
     <td style="text-align: center;">
       <img src="https://github.com/user-attachments/assets/db87f028-cbed-4207-a29f-c61970a88494" width="200" alt="Vijay Kumar">
+    </td>
+  </tr>
+  <tr>
+  <td style="text-align: center;">
+      <img src="https://github.com/user-attachments/assets/73bb8b91-78d4-46fd-9375-d5b650205b42" width="200" alt="Sri Ramgopal Tandra"> 
+    </td>
+    <td style="text-align: center;">
+      <img src="https://github.com/user-attachments/assets/2a8eee3b-6282-4104-b35d-ecb51912a8eb" width="200" alt="Sri Ramgopal Tandra"> 
+    </td>
+    <td style="text-align: center;">
+      <img src="https://github.com/user-attachments/assets/d74b01f3-eaf6-45e0-88d0-dd9e4071267f" width="200" alt="Vijay Kumar">
     </td>
   </tr>
 </table>
