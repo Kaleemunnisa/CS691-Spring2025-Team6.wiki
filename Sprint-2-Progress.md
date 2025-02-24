@@ -159,7 +159,7 @@ Ensure event fetching, recommendation accuracy, and API responses work correctly
 </ul>
 ---
 
-## Results for Sprint 1
+## Results for Sprint 2
 
 <table>
   <tr>
