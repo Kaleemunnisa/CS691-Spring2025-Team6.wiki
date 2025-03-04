@@ -52,14 +52,14 @@ By developing a smart travel app that provides real-time, location-based recomme
     </td>
     <td>
       <div align="center">
-        <img src="https://github.com/user-attachments/assets/a3acd54c-cd01-4f50-87c5-9eab20f829f9" alt="Express.js" width="50">
-        <p style="font-size: 12px; margin: 5px 0 0;">Express.js</p>
+        <img src="https://github.com/user-attachments/assets/e035e5a8-f658-4eec-b6ed-4a25d3551e4f" alt="Fast API" width="100">
+        <p style="font-size: 12px; margin: 5px 0 0;">Fast Api</p>
       </div>
     </td>
     <td>
       <div align="center">
-        <img src="https://github.com/user-attachments/assets/219134c2-5826-4f32-a982-7127c2cbce40" alt="MySQL" width="50">
-        <p style="font-size: 12px; margin: 5px 0 0;">MySQL</p>
+       <img src="https://github.com/user-attachments/assets/dc0cf798-85f2-4500-ac6b-a4ff1ddcef6a" alt="CSS" width="50">
+        <p style="font-size: 12px; margin: 5px 0 0;">Python</p>
       </div>
     </td>
     <td>
