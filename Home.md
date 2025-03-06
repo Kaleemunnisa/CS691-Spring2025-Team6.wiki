@@ -147,13 +147,6 @@ To get the project up and running locally, follow these steps:
    npm install
    ```
 
-   For the **backend (Node.js, Express)**:
-
-   ```bash
-   cd backend
-   npm install
-   ```
-
 3. **Set up Firebase**:
 
    - Create a Firebase project at [Firebase Console](https://console.firebase.google.com/).
