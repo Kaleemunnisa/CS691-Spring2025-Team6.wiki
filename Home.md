@@ -180,10 +180,8 @@ To get the project up and running locally, follow these steps:
 
 ---
 
-### Key Updates for Expo:
+### Manual to Setup the Travel Guide.
 
-- You only need to install **Expo CLI** and run `npx expo start` to start the frontend.
-- **Expo Go** will be used for testing the app on your device.
-- If you’re using **Expo Managed Workflow**, there’s no need for a physical Android/iOS device for testing, as it works with simulators or Expo Go on any device.
+[📦 Deployment Manual](Deployment)
 
 ---
